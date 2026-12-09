@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ortam
+.venv/
+venv/
+.env
+
+# Streamlit gizli ayarları
+.streamlit/secrets.toml
+
+# Yayımlanmamış belgeler
+bildiri/
+*Savunma*
+~$*
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
+desktop.ini
