@@ -1,0 +1,28 @@
+{
+  "ana_model": "rf_ham_hafiza.joblib",
+  "degiskenler": {
+    "Ham+Hafiza": [
+      "Sicaklik",
+      "Nem",
+      "Ruzgar",
+      "Yagis",
+      "Son_yagistan_gun",
+      "Yagis_3g",
+      "Nem_dun",
+      "Sicaklik_3g"
+    ],
+    "Ham+FWI": [
+      "Sicaklik",
+      "Nem",
+      "Ruzgar",
+      "Yagis",
+      "FFMC",
+      "DMC",
+      "DC",
+      "ISI",
+      "BUI",
+      "FWI"
+    ]
+  },
+  "taban_oran": 0.5655737704918032
+}

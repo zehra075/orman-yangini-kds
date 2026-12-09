@@ -1,0 +1,33 @@
+{
+  "kayip": 10.0,
+  "eylemler": [
+    {
+      "kod": "rutin",
+      "seviye": "Düşük",
+      "renk": "#0ca30c",
+      "oneri": "Rutin devriye",
+      "isletme_maliyeti": 0.0,
+      "etkinlik": 0.0
+    },
+    {
+      "kod": "artirilmis",
+      "seviye": "Orta",
+      "renk": "#fab219",
+      "oneri": "Devriye sıklığını artır, gözetleme kulelerini uyar",
+      "isletme_maliyeti": 1.0,
+      "etkinlik": 0.5
+    },
+    {
+      "kod": "mudahale",
+      "seviye": "Yüksek",
+      "renk": "#d03b3b",
+      "oneri": "Müdahale ekiplerini hazır tut, ormana giriş kısıtlaması öner",
+      "isletme_maliyeti": 4.0,
+      "etkinlik": 0.9
+    }
+  ],
+  "esikler": [
+    0.2,
+    0.75
+  ]
+}

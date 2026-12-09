@@ -1,0 +1,43 @@
+=== Genel önem: RF Ham+Hafiza (ortalama |SHAP|) ===
+Yagis               0.1525
+Son_yagistan_gun    0.1000
+Yagis_3g            0.0773
+Sicaklik            0.0625
+Nem                 0.0452
+Sicaklik_3g         0.0432
+Nem_dun             0.0308
+Ruzgar              0.0095
+
+=== Genel önem: RF Ham+FWI (ortalama |SHAP|) ===
+FFMC        0.1771
+ISI         0.1544
+FWI         0.0840
+DC          0.0199
+BUI         0.0180
+DMC         0.0166
+Yagis       0.0147
+Nem         0.0035
+Sicaklik    0.0015
+Ruzgar      0.0008
+
+=== Örnek gün açıklamaları (ana model) ===
+[yuksek_risk] Sidi-Bel Abbes, 30.07.2012 — gerçek: yangın var, tahmin: %100
+  Tahmin edilen yangın olasılığı %100. Riski en çok artıran: yağış yok (+0,13), son yağıştan beri 5 gün geçmiş (+0,08).
+[sinirda] Sidi-Bel Abbes, 01.09.2012 — gerçek: yangın yok, tahmin: %50
+  Tahmin edilen yangın olasılığı %50. Riski en çok artıran: yağış yok (+0,13), son 3 günde yağış yok (+0,10). Riski azaltan: nem %86 (-0,15), sıcaklık 29 °C (-0,14).
+[dusuk_risk] Bejaia, 15.06.2012 — gerçek: yangın yok, tahmin: %0
+  Tahmin edilen yangın olasılığı %0. Riski azaltan: yağış 3,1 mm (-0,14), bugün yağış var (-0,11).
+
+=== AS3: Bejaia'da eğitilen model, Sidi-Bel Abbes'te ===
+Yangın günü: 79, kaçırılan: 23
+Kaçırılan yangınlarda son yağıştan beri gün (medyan): 1.0
+Yakalanan yangınlarda son yağıştan beri gün (medyan): 5.5
+Kaçırılan yangınlarda değişkenlerin ortalama SHAP katkısı:
+Son_yagistan_gun   -0.097
+Yagis              -0.089
+Yagis_3g           -0.086
+Nem                -0.017
+Ruzgar             -0.002
+Nem_dun             0.018
+Sicaklik_3g         0.024
+Sicaklik            0.024

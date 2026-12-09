@@ -1,0 +1,73 @@
+Set,L,Politika,Gunluk_maliyet
+Ham,5,Her gün rutin,2.8279
+Ham,5,Her gün müdahale,4.2828
+Ham,5,"Öneri eşikleri (0,30 / 0,70)",2.668
+Ham,5,Karar teorisi,2.1332
+Ham,5,Veri-optimal eşikler (iyimser),2.1168
+Ham,5,Mükemmel bilgi (alt sınır),1.9795
+Ham,10,Her gün rutin,5.6557
+Ham,10,Her gün müdahale,4.5656
+Ham,10,"Öneri eşikleri (0,30 / 0,70)",3.2664
+Ham,10,Karar teorisi,3.2213
+Ham,10,Veri-optimal eşikler (iyimser),3.1926
+Ham,10,Mükemmel bilgi (alt sınır),2.8279
+Ham,20,Her gün rutin,11.3115
+Ham,20,Her gün müdahale,5.1311
+Ham,20,"Öneri eşikleri (0,30 / 0,70)",4.4631
+Ham,20,Karar teorisi,4.0287
+Ham,20,Veri-optimal eşikler (iyimser),3.9508
+Ham,20,Mükemmel bilgi (alt sınır),3.3934
+Ham,50,Her gün rutin,28.2787
+Ham,50,Her gün müdahale,6.8279
+Ham,50,"Öneri eşikleri (0,30 / 0,70)",8.0533
+Ham,50,Karar teorisi,5.8115
+Ham,50,Veri-optimal eşikler (iyimser),5.6639
+Ham,50,Mükemmel bilgi (alt sınır),5.0902
+Ham+Hafiza,5,Her gün rutin,2.8279
+Ham+Hafiza,5,Her gün müdahale,4.2828
+Ham+Hafiza,5,"Öneri eşikleri (0,30 / 0,70)",2.6066
+Ham+Hafiza,5,Karar teorisi,2.1086
+Ham+Hafiza,5,Veri-optimal eşikler (iyimser),2.1004
+Ham+Hafiza,5,Mükemmel bilgi (alt sınır),1.9795
+Ham+Hafiza,10,Her gün rutin,5.6557
+Ham+Hafiza,10,Her gün müdahale,4.5656
+Ham+Hafiza,10,"Öneri eşikleri (0,30 / 0,70)",3.1189
+Ham+Hafiza,10,Karar teorisi,3.1844
+Ham+Hafiza,10,Veri-optimal eşikler (iyimser),3.1189
+Ham+Hafiza,10,Mükemmel bilgi (alt sınır),2.8279
+Ham+Hafiza,20,Her gün rutin,11.3115
+Ham+Hafiza,20,Her gün müdahale,5.1311
+Ham+Hafiza,20,"Öneri eşikleri (0,30 / 0,70)",4.1434
+Ham+Hafiza,20,Karar teorisi,4.0574
+Ham+Hafiza,20,Veri-optimal eşikler (iyimser),3.9016
+Ham+Hafiza,20,Mükemmel bilgi (alt sınır),3.3934
+Ham+Hafiza,50,Her gün rutin,28.2787
+Ham+Hafiza,50,Her gün müdahale,6.8279
+Ham+Hafiza,50,"Öneri eşikleri (0,30 / 0,70)",7.2172
+Ham+Hafiza,50,Karar teorisi,5.9877
+Ham+Hafiza,50,Veri-optimal eşikler (iyimser),5.5984
+Ham+Hafiza,50,Mükemmel bilgi (alt sınır),5.0902
+Ham+FWI,5,Her gün rutin,2.8279
+Ham+FWI,5,Her gün müdahale,4.2828
+Ham+FWI,5,"Öneri eşikleri (0,30 / 0,70)",2.5697
+Ham+FWI,5,Karar teorisi,2.0246
+Ham+FWI,5,Veri-optimal eşikler (iyimser),2.0123
+Ham+FWI,5,Mükemmel bilgi (alt sınır),1.9795
+Ham+FWI,10,Her gün rutin,5.6557
+Ham+FWI,10,Her gün müdahale,4.5656
+Ham+FWI,10,"Öneri eşikleri (0,30 / 0,70)",2.9221
+Ham+FWI,10,Karar teorisi,2.9057
+Ham+FWI,10,Veri-optimal eşikler (iyimser),2.8975
+Ham+FWI,10,Mükemmel bilgi (alt sınır),2.8279
+Ham+FWI,20,Her gün rutin,11.3115
+Ham+FWI,20,Her gün müdahale,5.1311
+Ham+FWI,20,"Öneri eşikleri (0,30 / 0,70)",3.627
+Ham+FWI,20,Karar teorisi,3.5574
+Ham+FWI,20,Veri-optimal eşikler (iyimser),3.5328
+Ham+FWI,20,Mükemmel bilgi (alt sınır),3.3934
+Ham+FWI,50,Her gün rutin,28.2787
+Ham+FWI,50,Her gün müdahale,6.8279
+Ham+FWI,50,"Öneri eşikleri (0,30 / 0,70)",5.7418
+Ham+FWI,50,Karar teorisi,5.2541
+Ham+FWI,50,Veri-optimal eşikler (iyimser),5.2377
+Ham+FWI,50,Mükemmel bilgi (alt sınır),5.0902

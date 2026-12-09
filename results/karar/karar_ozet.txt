@@ -1,0 +1,61 @@
+=== Varsayılan maliyet modeli ===
+  Düşük   rutin       işletme=0  etkinlik=0
+  Orta    artirilmis  işletme=1  etkinlik=0.5
+  Yüksek  mudahale    işletme=4  etkinlik=0.9
+  Yangın kaybı L = 10
+  Maliyet matrisi [yangın yok, yangın var]:
+    Düşük   [ 0. 10.]
+    Orta    [1. 6.]
+    Yüksek  [4. 5.]
+  Teorik eşikler: t1 = 0.200, t2 = 0.750
+
+=== Eşikler: teori vs veri-optimal (RF) ===
+       Set  L  t1_teori  t2_teori  t1_veri  t2_veri
+       Ham  5      0.40     1.000     0.22     1.01
+       Ham 10      0.20     0.750     0.20     0.68
+       Ham 20      0.10     0.375     0.20     0.22
+       Ham 50      0.04     0.150     0.20     0.20
+Ham+Hafiza  5      0.40     1.000     0.50     1.00
+Ham+Hafiza 10      0.20     0.750     0.30     0.62
+Ham+Hafiza 20      0.10     0.375     0.30     0.30
+Ham+Hafiza 50      0.04     0.150     0.30     0.30
+   Ham+FWI  5      0.40     1.000     0.32     1.01
+   Ham+FWI 10      0.20     0.750     0.12     0.68
+   Ham+FWI 20      0.10     0.375     0.12     0.32
+   Ham+FWI 50      0.04     0.150     0.12     0.12
+
+=== Ortalama günlük maliyet (RF) ===
+L                                             5      10      20      50
+Set        Politika                                                    
+Ham        Her gün müdahale                4.283  4.566   5.131   6.828
+           Her gün rutin                   2.828  5.656  11.311  28.279
+           Karar teorisi                   2.133  3.221   4.029   5.811
+           Mükemmel bilgi (alt sınır)      1.980  2.828   3.393   5.090
+           Veri-optimal eşikler (iyimser)  2.117  3.193   3.951   5.664
+           Öneri eşikleri (0,30 / 0,70)    2.668  3.266   4.463   8.053
+Ham+FWI    Her gün müdahale                4.283  4.566   5.131   6.828
+           Her gün rutin                   2.828  5.656  11.311  28.279
+           Karar teorisi                   2.025  2.906   3.557   5.254
+           Mükemmel bilgi (alt sınır)      1.980  2.828   3.393   5.090
+           Veri-optimal eşikler (iyimser)  2.012  2.898   3.533   5.238
+           Öneri eşikleri (0,30 / 0,70)    2.570  2.922   3.627   5.742
+Ham+Hafiza Her gün müdahale                4.283  4.566   5.131   6.828
+           Her gün rutin                   2.828  5.656  11.311  28.279
+           Karar teorisi                   2.109  3.184   4.057   5.988
+           Mükemmel bilgi (alt sınır)      1.980  2.828   3.393   5.090
+           Veri-optimal eşikler (iyimser)  2.100  3.119   3.902   5.598
+           Öneri eşikleri (0,30 / 0,70)    2.607  3.119   4.143   7.217
+
+=== Kazanç oranı (karar teorisi): (en iyi sabit politika - KT) / (en iyi sabit - mükemmel) ===
+L             5     10    20    50
+Set                               
+Ham         81.9  77.4  63.4  58.5
+Ham+FWI     94.7  95.5  90.6  90.6
+Ham+Hafiza  84.8  79.5  61.8  48.3
+
+=== Alarm seviyesi dağılımı: RF Ham+Hafiza, L = 10 (katdışı) ===
+Yangin  Yangın var  Yangın yok
+Alarm                         
+Düşük            0          63
+Orta            35          40
+Yüksek         103           3
